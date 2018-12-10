@@ -1,4 +1,4 @@
-[Proton](https://github.com/ValveSoftware/Proton) 3.16-5 ships with [FAudio](https://github.com/FNA-XNA/FAudio) as its XAudio2/X3DAudio/XAPOFX/XACT3 implementation. It is introduced as a Linux-native library that is accessed by Wine, with the Wine XAudio source now acting as a very thin wrapper containing the absolute minimum code necessary to make FAudio work in Wine's environment.
+[Proton](https://github.com/ValveSoftware/Proton) X.XX-X ships with [FAudio](https://github.com/FNA-XNA/FAudio) as its XAudio2/X3DAudio/XAPOFX/XACT3 implementation. It is introduced as a Linux-native library that is accessed by Wine, with the Wine XAudio source now acting as a very thin wrapper containing the absolute minimum code necessary to make FAudio work in Wine's environment.
 
 The expectation is that Wine's side is going to change very little, as 99% of the code is just calling FAudio with the parameters given by the application, entirely unmodified. The "real" work is in one of two things:
 
