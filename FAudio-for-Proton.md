@@ -28,7 +28,7 @@ FAudio has only three requirements:
 
 An optional fourth requirement is FFmpeg, for WMA support.
 
-To download and compile FAudio:
+To download and compile FAudio via Git:
 ```
 git clone git://github.com/FNA-XNA/FAudio.git
 cd FAudio
