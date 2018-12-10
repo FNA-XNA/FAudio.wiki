@@ -13,7 +13,7 @@ To help users who are interested in playing with FAudio, here is a quick guide f
 
 FAudio is a library that acts like Microsoft's XAudio. XAudio is a low-level audio library used on Windows, Xbox 360, and Xbox One. FAudio mimics the XAudio API as closely as possible, so existing XAudio code does not have to change (much).
 
-Usually Linux games use OpenAL, which does not fit well for mimicking XAudio. Think of it like this: If OpenAL is like Audio OpenGL, FAudio is more like Audio Vulkan.
+Usually Linux games use OpenAL. OpenAL is great, but does not fit well for mimicking XAudio. Think of it like this: If OpenAL is like Audio OpenGL, FAudio is more like Audio Vulkan.
 
 Reimplementing XAudio was a lot easier than you might think, because it's much lower-level than other audio libraries! And much like OpenGL->Vulkan, it has similar upsides/downsides. FAudio was relatively easy for one person to write and has so far been easy for others to understand, but the downside is that if something goes wrong, lots of bad things can happen (somewhat by design). You may experience hard crashes, or worse, hideous screeching sounds coming out of your speakers/headphones.
 
