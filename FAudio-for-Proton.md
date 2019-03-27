@@ -46,10 +46,10 @@ make
 
 ## Part 2: Installing FAudio (Proton)
 
-Copy your libFAudio.so to the Proton dist's lib/lib64 folder. For example:
+Copy your libFAudio.so.0 to the Proton dist's lib/lib64 folder. For example:
 
 ```
-cp libFAudio.so ~/.local/share/Steam/steamapps/common/Proton\ 3.16/dist/lib64/
+cp libFAudio.so.0 ~/.local/share/Steam/steamapps/common/Proton\ 3.16/dist/lib64/
 ```
 
 Yeah, that's really it. A bit easier than a Wine rebuild, no? If you want to go back to the official build, you can extract it from `proton_dist.tar.gz`, found in the Proton folder.
